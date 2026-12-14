@@ -16,6 +16,12 @@ This repository holds the signed installers and update files only. Download the 
 - **Knows the common fixes.** 193 known-fix guides in 19 areas, including Outlook, Teams, OneDrive,
   printing, network, VPN, display and docks, sign-in, BitLocker and Defender. Click **Fixes** (or
   press Ctrl+K) to search them. Pick one and DiagMate first checks whether this PC has that problem.
+- **Checks the PC by itself.** Click **Checkup** and DiagMate tests the PC for the problems it can
+  spot without being told: a disk that is nearly full or failing, repeated crashes, a stuck print
+  queue, protection that is switched off, and more. It uses no AI and changes nothing. An optional
+  tray icon runs a few of these checks in the background and tells you when it spots a problem.
+- **Proves the fix worked.** After a fix from the library, DiagMate runs the same test again and
+  says plainly whether the problem is gone.
 - **Explains instead of guessing.** Each case ends with a short verdict: what's going on, how sure
   it is, the evidence, and what to do next.
 
