@@ -39,7 +39,7 @@ This repository holds the signed installers and update files only. Download the 
 ## What leaves your PC
 
 - **To the AI service you choose.** Your messages and the diagnostic results go to that service, so
-  DiagMate can reason about them: Anthropic, OpenRouter, or your own AI server (LM Studio or
+  DiagMate can reason about them: Anthropic, or your own AI server (LM Studio or
   Ollama) if you set one up. Results can include the computer name, user names, device and printer
   names, installed programs and event-log text.
 - **To GitHub, to check for updates.**
@@ -49,8 +49,8 @@ This repository holds the signed installers and update files only. Download the 
 ## Requirements
 
 - Windows 11, 64-bit.
-- An API key from [Anthropic](https://console.anthropic.com) or [OpenRouter](https://openrouter.ai),
-  or an AI server on your network. You pay the AI service for what you use.
+- An API key from [Anthropic](https://console.anthropic.com),
+  or an AI server on your PC or network. You pay the AI service for what you use.
 
 ## Install
 
